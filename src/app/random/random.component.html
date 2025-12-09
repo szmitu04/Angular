@@ -1,0 +1,9 @@
+<p>random works!</p>
+
+<button (click)="generate()">Losuj liczbę</button>
+
+<p>Wylosowana liczba: {{ number() }}</p>
+
+<p [style.color]="isLowerHalf() ? 'green' : 'red'">
+  {{ message() }}
+</p>

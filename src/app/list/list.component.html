@@ -1,0 +1,22 @@
+<p>list works!</p>
+
+
+<input
+  type="text"
+  [value]="newItem()"
+  (input)="updateInput($any($event.target).value)"
+  placeholder="Wpisz tekst"
+/>
+
+<button (click)="addItem()">Dodaj</button>
+
+<ul>
+  @for (item of items(); track $index; let i = $index) {
+    <li>
+      {{ item }}
+      <a href="#" (click)="removeItem(i); $event.preventDefault()">
+        usuń
+      </a>
+    </li>
+  }
+</ul>
