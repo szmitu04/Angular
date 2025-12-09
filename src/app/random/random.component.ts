@@ -21,9 +21,9 @@ export class RandomComponent {
     this.number.set(value);
 
     if (value <= 0.5 * this.max) {
-      this.message.set('Liczba w dolnej połowie zakresu');
-    } else {
       this.message.set('Liczba w górnej połowie zakresu');
+    } else {
+      this.message.set('Liczba w dolnej połowie zakresu');
     }
   }
 
