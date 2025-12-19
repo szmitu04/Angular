@@ -1,47 +1,83 @@
-<p>add-person works!</p>
+
 <h2>Dodaj osobę</h2>
 
-<form>
-  <label>
-    Imię:
-    <input type="text" [(ngModel)]="person.firstName" name="firstName">
-  </label>
+<form class="form">
+
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Imię</mat-label>
+    <input
+      matInput
+      type="text"
+      [(ngModel)]="person.firstName"
+      name="firstName"
+    >
+  </mat-form-field>
   <br><br>
 
-  <label>
-    Nazwisko:
-    <input type="text" [(ngModel)]="person.familyName" name="familyName">
-  </label>
+
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Nazwisko</mat-label>
+    <input
+      matInput
+      type="text"
+      [(ngModel)]="person.familyName"
+      name="familyName"
+    >
+  </mat-form-field>
   <br><br>
 
-  <label>
-    Wiek:
-    <input type="number" [(ngModel)]="person.age" name="age">
-  </label>
+
+  <mat-form-field appearance="outline" class="full-width">
+    <mat-label>Wiek</mat-label>
+    <input
+      matInput
+      type="number"
+      [(ngModel)]="person.age"
+      name="age"
+    >
+  </mat-form-field>
   <br><br>
 
   <fieldset>
     <legend>Adres</legend>
 
-    <label>
-      Miasto:
-      <input type="text" [(ngModel)]="person.address.city" name="city">
-    </label>
+
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Miasto</mat-label>
+      <input
+        matInput
+        type="text"
+        [(ngModel)]="person.address.city"
+        name="city"
+      >
+    </mat-form-field>
     <br><br>
 
-    <label>
-      Ulica:
-      <input type="text" [(ngModel)]="person.address.street" name="street">
-    </label>
+
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Ulica</mat-label>
+      <input
+        matInput
+        type="text"
+        [(ngModel)]="person.address.street"
+        name="street"
+      >
+    </mat-form-field>
     <br><br>
 
-    <label>
-      Kod pocztowy:
-      <input type="text" [(ngModel)]="person.address.postCode" name="postCode">
-    </label>
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Kod pocztowy</mat-label>
+      <input
+        matInput
+        type="text"
+        [(ngModel)]="person.address.postCode"
+        name="postCode"
+      >
+    </mat-form-field>
   </fieldset>
 
   <br>
 
-  <button type="button" (click)="save()">Zapisz</button>
+  <button mat-raised-button color="primary" (click)="save()">Zapisz</button>
+
 </form>

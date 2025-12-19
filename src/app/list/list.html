@@ -1,4 +1,4 @@
-<p>list works!</p>
+
 
 
 @if (people.length === 0) {
@@ -7,16 +7,17 @@
 
 <ul>
   @for (person of people; track $index) {
-    <li>
-      {{ person.firstName }} {{ person.familyName }}
-      ({{ person.age }} lat)
+    <mat-list role="list">
+      <mat-list-item role="listitem">
+        {{ person.firstName }} {{ person.familyName }} ({{ person.age }} lat)
+        |
 
-      |
-      <a [routerLink]="['/details', $index]">szczegóły</a>
-      |
-      <a href="#" (click)="delete($index); $event.preventDefault()">
-        usuń
-      </a>
-    </li>
+        <a mat-raised-button color="primary" [routerLink]="['/details', $index]">szczegóły</a>
+        |
+
+        <a mat-raised-button color="primary" href="#" (click)="delete($index); $event.preventDefault()">usuń</a>
+      </mat-list-item>
+
+    </mat-list>
   }
 </ul>

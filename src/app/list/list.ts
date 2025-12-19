@@ -1,11 +1,13 @@
 import { Component, OnInit } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { Person, PersonService } from '../person.service';
+import {MatListModule} from '@angular/material/list';
+import {MatButtonModule} from '@angular/material/button';
 
 @Component({
   selector: 'app-list',
   standalone: true,
-  imports: [RouterLink],
+  imports: [RouterLink, MatListModule, MatButtonModule],
   templateUrl: './list.html'
 })
 export class ListComponent implements OnInit {
